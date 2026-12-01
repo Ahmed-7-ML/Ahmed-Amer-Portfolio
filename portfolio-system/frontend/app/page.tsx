@@ -687,6 +687,57 @@ export default function Home() {
 
               <div className="flex flex-col gap-4">
                 
+                {/* AI Project: SeaGen Agent */}
+                <div className="relative group flex flex-col sm:flex-row gap-5 items-start rounded-2xl p-6 bg-card border border-border hover:border-border2 hover:bg-card2 transition-all duration-300">
+                  <div className="flex-shrink-0 w-[70px] h-[70px] rounded-2xl bg-[#1a1a1a] border border-border flex items-center justify-center text-3xl">
+                    🌊
+                  </div>
+                  <div className="flex-1 min-w-0">
+                    <h4 className="text-[18px] font-bold text-white mb-1 tracking-tight">SeaGen Agent — Autonomous Deep-Research Agent</h4>
+                    <p className="font-mono text-[10px] text-dim tracking-widest mb-1.5 uppercase">AGENTIC AI & LLM RESEARCH</p>
+                    <p className="text-[13px] text-[#999] leading-[1.7] mb-3">
+                      Autonomous deep-research assistant that searches the live web, academic papers (ArXiv) and Wikipedia, reasons through a ReAct loop powered by LangChain & LangGraph, writes a structured report, and exports it as a styled PDF via WeasyPrint — all from a Gradio web app.
+                    </p>
+                    <div className="flex flex-wrap gap-1.5">
+                      <span className="px-2.5 py-1 bg-muted border border-border rounded font-mono text-[11px] text-[#aaa]">Python</span>
+                      <span className="px-2.5 py-1 bg-muted border border-border rounded font-mono text-[11px] text-[#aaa]">LangChain</span>
+                      <span className="px-2.5 py-1 bg-muted border border-border rounded font-mono text-[11px] text-[#aaa]">LangGraph</span>
+                      <span className="px-2.5 py-1 bg-muted border border-border rounded font-mono text-[11px] text-[#aaa]">Groq</span>
+                      <span className="px-2.5 py-1 bg-muted border border-border rounded font-mono text-[11px] text-[#aaa]">Gradio</span>
+                      <span className="px-2.5 py-1 bg-muted border border-border rounded font-mono text-[11px] text-[#aaa]">WeasyPrint</span>
+                    </div>
+                  </div>
+                  <div className="flex-shrink-0 flex flex-col gap-2">
+                    <a
+                      href="https://github.com/Ahmed-7-ML/SeaGen-Agent/tree/main"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      title="GitHub Repository"
+                      className="w-[34px] h-[34px] flex items-center justify-center border border-border2 rounded-md text-dim text-sm group-hover:bg-white group-hover:text-black transition-all"
+                    >
+                      ↪
+                    </a>
+                    <a
+                      href="https://lnkd.in/p/epWqq2hp"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      title="LinkedIn Post"
+                      className="w-[34px] h-[34px] flex items-center justify-center border border-border2 rounded-md text-dim text-sm group-hover:bg-white group-hover:text-black transition-all"
+                    >
+                      💼
+                    </a>
+                    <a
+                      href="https://youtu.be/8lgmspggmFI"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      title="YouTube Demo"
+                      className="w-[34px] h-[34px] flex items-center justify-center border border-border2 rounded-md text-dim text-sm group-hover:bg-white group-hover:text-black transition-all"
+                    >
+                      ▶️
+                    </a>
+                  </div>
+                </div>
+
                 {/* AI Project 1: VisionAssist */}
                 <div className="relative group flex flex-col sm:flex-row gap-5 items-start rounded-2xl p-6 bg-card border border-border hover:border-border2 hover:bg-card2 transition-all duration-300">
                   <div className="flex-shrink-0 w-[70px] h-[70px] rounded-2xl bg-[#1a1a1a] border border-border flex items-center justify-center text-3xl">
