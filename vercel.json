@@ -1,5 +1,5 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "buildCommand": "cd portfolio-system/frontend && npm install && npm run build",
+  "buildCommand": "npm install --prefix portfolio-system/frontend && npm run build --prefix portfolio-system/frontend",
   "outputDirectory": "portfolio-system/frontend/.next"
 }
